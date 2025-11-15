@@ -1,0 +1,372 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: "Marigold";
+    background-color: #f9f8f6;
+    margin: 0;
+    padding: 0;
+}
+.encabezado{
+    /*background-image: url(https://madecentro.com/cdn/shop/files/maderas-tablero-aglomerado-bardolino-textura-madecentro_512x360.jpg?v=1699648045);*/
+    background-image: url(./Logo/encabezado.png);
+    color: black;
+    width: 100%;
+    padding: 0 20px;
+    margin: 0 auto;
+    height: 100px;
+    left: 0;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 200px;
+}
+
+.encabezado-boton{
+    font-size: 18px;
+    margin: 0;
+    padding: 2px;
+    text-align: center;
+    color: black;
+    display: inline-block;
+    text-decoration: none;
+    transition: all 0.3s;
+    border-bottom: 3px solid transparent;
+}
+.encabezado-boton:hover {
+    color: #f9f8f6;
+    transform: translateY(-10px);
+    border-bottom: 3px solid #f9f8f6;
+}
+.encabezado nav, .encabezado h1 {
+    text-align: center;
+}
+
+.encabezado a{
+    font-size: 18px;
+    margin: 0;
+}
+.encabezado img{
+    width: 90px;
+    height: 90px;
+    transition: 0.5s;
+}
+.encabezado img:hover {
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+
+.nav-izquierda {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start;
+}
+
+.nav-derecha {
+    display: flex;
+    justify-content: flex-end;
+}
+.redes{
+    height: 45px;
+    width: 45px;
+    padding: 5px;
+    text-align: center;
+    color: black;
+    display: inline-block;
+    transition: 0.2s;
+}
+a:hover .redes{
+    color: white;
+    transform: translateY(-10px)
+
+}
+.banner{
+    /*background-image: url(../stactic/Logo/Trabajos/Banner/2.jpeg);*/
+    background-image: url(./Logo/Trabajos/Portada2/12\ 1.png);
+    background-size: cover;        /* Hace que la imagen cubra todo el section */
+    background-position: top center;   /* Centra la imagen */
+    background-repeat: no-repeat;  /* Evita que se repita */
+    min-height: 200px;             /* Altura mínima del banner, ajustable */
+    color: white;                  /* Por si pones texto encima */
+    text-align: center;
+    padding: 40px 20px;
+    height: 32rem;
+    width: 100%;
+}
+.banner h2{
+    font-size: 55px;
+    text-align: center;
+    align-items: center;
+    padding: 0;
+    margin: 120px;
+}
+.customer-service{
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: space-between; 
+    padding: 50px 100px;
+    margin:0;
+    gap: 70px;
+    border-radius: 50px 50px 0 0 ;
+    
+}
+.customer{
+    width: 50%;
+    padding:  100px 0;
+}
+
+.services{
+    width: 50%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 50px;
+}
+.services a{
+    color: #154B52;
+    font-weight: 600;
+    display: inline-block;
+    transition: 0.2s;
+}
+.services a:hover{
+    color: #000B0D;
+    transform: translateY(-10px)
+}
+.services-size{
+    width: calc(33.33% - 60px);
+    align-items: center;
+    text-align: center;
+    width: 20%;
+}
+.services-size img{
+    width: 70px;
+    height: 70px;
+}
+.services a{
+    text-decoration: none;
+}
+
+.jobs-ok{
+    width: 100%;
+    background-color: white;
+    height: auto;
+    padding: 20px;
+}
+.jobs-ok h2{
+    text-align: center;
+    font-size: 40px;
+    top: 10px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    margin: auto;
+    width: 100%;
+    max-width: 1200px;
+    grid-gap: 24px;
+    padding: 16px; 
+  }
+  
+  @media (min-width: 540px) {
+    .cards {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (min-width: 960px) {
+    .cards {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+  
+  .card {
+    position: relative;
+    padding-bottom: 150%;
+  }
+  
+  .card-background {
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    left: 0; top: 0; right: 0; bottom: 0;
+    border-radius: 24px;
+    filter: brightness(.95) saturate(1.5) contrast(.85);
+    transition: .3s;
+  }
+  
+  .card-content {
+    position: absolute;
+    padding: 24px;
+    color: white;
+  }
+  
+  .card-content p {
+    color: rgba(255, 255, 255, .6);
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-size: .9rem;
+  }
+  
+  .card-content h3 {
+    font-size: 1.9rem;
+    color: rgba(255, 255, 255, .9);
+    text-shadow: 2px 2px 20px rgba(0, 0, 0, .2);
+  }
+  
+  .card:hover .card-background {
+    transform: scale(1.05);
+  }
+  
+  .cards:hover > .card:not(:hover) > .card-background {
+    filter: brightness(.5) saturate(0) contrast(1.2) blur(20px);
+  }
+
+.FAQ{
+    width: 100%;
+    height: auto;
+    padding: 5rem 10rem;
+    background-color: white;
+}
+.block_faq{
+    flex-direction: column;
+}
+
+details {
+    background: black;
+    color: white;
+    border-radius: 5px;
+    margin: 5px 0;
+    padding: 0.8rem;
+    transition: transform 0.3s ease;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+    outline: none;
+    transition: transform 0.3s ease;
+}
+
+details[open] {
+    background: #1e1e1e;
+}
+
+.llamado{
+    width: 100%;
+    background-color: white;
+    height: 20rem;
+    padding: 50px;
+    margin: 20px 0;
+    align-content: center;
+    
+}
+.llamado h2{
+    text-align: center;
+    font-size: 40px;
+}
+.footer {
+    background-image: url(./Logo/encabezado.png);
+    color: black;
+    padding:20px;
+    background-size:cover;
+    background-repeat: no-repeat;
+    width: 100%;
+}
+
+.footer-contenido {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 100px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-contenido h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: black;
+}
+.footer img{
+    width: 150px;
+    height: 150px;
+    align-items: center;
+    position: relative;
+    left: 20%;
+    transition: 0.5s;
+}
+.footer img:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+
+.footer-info p, .footer-enlaces a, .footer-contacto p, .footer-copy {
+    font-weight: 500;
+}
+.footer-info, .footer-enlaces, .footer-contacto p {
+    flex: 1 1 250px;
+    color: black;
+}
+.footer-info p:hover, .footer-enlaces a:hover, .footer-contacto p:hover {
+    color: #fff;
+    transition: color 0.5s ease;
+}
+.footer-enlaces ul {
+    list-style: none;
+    padding: 0;
+}
+.footer-enlaces li {
+    margin-bottom: 10px;
+}
+.footer-enlaces a {
+    /*color: #ccc;*/
+    color: black;
+    text-decoration: none;
+    transition: color 0.5s ease;
+}
+.footer-copy {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 15px;
+    /*color: #aaa;*/
+    color: black;
+    border-top: 2px solid #444;
+    padding-top: 15px;
+}
+.footer-copy:hover{
+    color: #fff;
+    transition: color 0.5s ease;
+}
+
+
+
+@media(min-width: 1440px) {
+    .encabezado{
+        max-width: 2000px;
+        width: 100%;
+    }
+    .customer-service{
+        /*padding: 100px 200px;*/
+        gap: 100px;
+        padding: 100px 50px 100px 250px;
+    }
+    .services{
+    width: 50%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    }
+    .services-size{
+    width: calc(33.33% - 60px);
+    align-items: center;
+    text-align: center;
+    width: 20%;
+    }
+.services-size img{
+    width: 80px;
+    height: 80px;
+    }
+}

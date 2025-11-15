@@ -1,0 +1,24 @@
+@font-face {
+    font-family:"Farabee";
+    src:url("./Fuentes/Farabee-font/Farabee\ Thin.ttf") format(truetype);
+}
+@font-face {
+    font-family: "Woobly";
+    src: url(./Fuentes/Woobly-font/Woobly.ttf) format(truetype);
+}
+@font-face {
+    font-family: "Hyperiot";
+    src: url(./Fuentes/Hyperiot/Hyperiot.otf) format(truetype);
+}
+@font-face {
+    font-family: "Muckley";
+    src: url(./Fuentes/Muckley/Muckley-Medium.ttf) format(truetype);
+}
+@font-face {
+    font-family: "Hikasami";
+    src: url(./Fuentes/rars/fonts/ttf/Hikasami-Bold.ttf) format(truetype);
+}
+@font-face {
+    font-family: "Marigold";
+    src: url(./Fuentes/Marigold-Magic/MarigoldMagic-PersonalUse-Bold.ttf) format(truetype);
+}
